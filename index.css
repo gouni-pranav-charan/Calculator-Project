@@ -1,0 +1,14 @@
+body{
+    text-align: center;
+}
+#input{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+    length:20px;
+    width: 200px;
+    margin: 0 auto;
+}
+.parent{
+    border: 1px solid black;
+}
